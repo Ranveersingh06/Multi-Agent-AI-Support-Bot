@@ -1,6 +1,6 @@
-# Django AI Employees
+# Multi-Agent AI Support Bot
 
-Django AI Employees is an AI-powered customer support platform built with **Django**, **Google Gemini**, and **ChromaDB**. It simulates customer support for a fictional air conditioner retailer, **CoolBreeze AC**, where an AI assistant named **Maya** helps customers with order tracking, refund requests, warranty inquiries, and policy-related questions.
+Multi-Agent AI Support Bot is an AI-powered customer support platform built with **Django**, **Google Gemini**, and **ChromaDB**. It simulates customer support for a fictional air conditioner retailer, **CoolBreeze AC**, where an AI assistant named **Maya** helps customers with order tracking, refund requests, warranty inquiries, and policy-related questions.
 
 The project demonstrates how **Large Language Models (LLMs)**, **Retrieval-Augmented Generation (RAG)**, and a **multi-agent architecture** can be integrated into a traditional Django application.
 
@@ -58,7 +58,7 @@ Support Agent (Maya)
 ## Project Structure
 
 ```text
-django_ai_employees/
+Multi-Agent-AI-Support-Bot/
 ├── dj_ai_employees_main/
 ├── orders/
 ├── support/
@@ -75,8 +75,8 @@ django_ai_employees/
 Clone the repository:
 
 ```bash
-git clone https://github.com/Ranveersingh06/django_ai_employees.git
-cd django_ai_employees
+git clone https://github.com/Ranveersingh06/Multi-Agent-AI-Support-Bot.git
+cd Multi-Agent-AI-Support-Bot
 ```
 
 Create a virtual environment:
